@@ -19,6 +19,7 @@ jobs:
       run: |
         mkdir -p downloads
         cd downloads
+        wget https://downloads.openwrt.org/releases/25.12.6/targets/ath79/generic/openwrt-imagebuilder-25.12.6-ath79-generic.Linux-x86_64.tar.zst
         
     - name: Determine release tag
       id: get_tag

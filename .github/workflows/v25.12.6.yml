@@ -30,7 +30,7 @@ jobs:
         
         cd openwrt-imagebuilder-*/
 
-        make image PROFILE="tplink_tl-wdr6500-v2" PACKAGES="apk-mbedtls base-files ca-bundle dnsmasq dropbear firewall4 fstools kmod-gpio-button-hotplug kmod-nft-offload libc libgcc libustream-mbedtls logd mtd netifd nftables procd-ujail swconfig uci uclient-fetch urandom-seed urngd wpad-basic-mbedtls kmod-ath9k kmod-ath10k-ct ath10k-firmware-qca9887-ct luci"
+        make image PROFILE="tplink_tl-wdr6500-v2" PACKAGES="apk-mbedtls base-files ca-bundle dnsmasq dropbear firewall4 fstools kmod-gpio-button-hotplug kmod-nft-offload libc libgcc libustream-mbedtls logd mtd netifd nftables procd-ujail uci uclient-fetch urandom-seed urngd wpad-basic-mbedtls kmod-ath9k kmod-ath10k-ct ath10k-firmware-qca9887-ct luci"
         
     - name: Determine release tag
       id: get_tag

@@ -30,7 +30,7 @@ jobs:
         
         cd openwrt-imagebuilder-*/
 
-        make image PROFILE="tplink_tl-wdr6500-v2" PACKAGES="base-files ca-bundle dnsmasq dropbear firewall4 fstools kmod-gpio-button-hotplug kmod-nft-offload libc libgcc libustream-mbedtls logd mtd netifd nftables procd-ujail uci uclient-fetch urandom-seed urngd wpad-basic-mbedtls kmod-ath9k kmod-ath10k-ct ath10k-firmware-qca9887-ct luci -apk-mbedtls -ath10k-board-qca988x -ath10k-firmware-qca988x-ct -kmod-usb-core -kmod-phy-ath79-usb -kmod-usb-common -kmod-pppox -kmod-pppoe -kmod-ppp -kmod-usb-ehci -kmod-usb-ledtrig-usbport -kmod-usb2 -swconfig -luci-proto-ppp -uboot-envtools -ppp -ppp-mod-pppoe -odhcp6c -odhcpd-ipv6only -luci-proto-ipv6"
+        make image PROFILE="tplink_tl-wdr6500-v2" PACKAGES="base-files ca-bundle dnsmasq dropbear firewall4 fstools kmod-gpio-button-hotplug kmod-nft-offload libc libgcc libustream-mbedtls logd mtd netifd nftables procd-ujail uci uclient-fetch urandom-seed urngd wpad-basic-mbedtls kmod-ath9k kmod-ath10k-ct ath10k-firmware-qca9887-ct luci -apk-mbedtls -ath10k-board-qca988x -ath10k-firmware-qca988x-ct -kmod-usb-core -kmod-phy-ath79-usb -kmod-usb-common -kmod-pppox -kmod-pppoe -kmod-ppp -kmod-usb-ehci -kmod-usb-ledtrig-usbport -kmod-usb2 -swconfig -luci-proto-ppp -luci-proto-ipv6 -uboot-envtools -ppp -ppp-mod-pppoe -odhcp6c -odhcpd-ipv6only -luci-proto-ipv6"
         
     - name: Determine release tag
       id: get_tag

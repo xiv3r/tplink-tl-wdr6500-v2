@@ -22,7 +22,7 @@ jobs:
         mkdir -p downloads
         cd downloads
         
-        wget https://github.com/xiv3r/tplink-tl-wdr6500-v2/releases/download/image-builder/openwrt-imagebuilder-25.12.6-ath79-generic.Linux-x86_64.tar.zst
+        wget https://github.com/xiv3r/tplink-tl-wdr6500-v2/releases/download/image-builder/openwrt-imagebuilder-25.12.7-ath79-generic.Linux-x86_64.tar.zst
         
         tar -xf openwrt-imagebuilder-*.tar.zst
         
@@ -36,7 +36,7 @@ jobs:
         if [ "${{ github.event_name }}" == "release" ]; then
           TAG_NAME="${{ github.event.release.tag_name }}"
         else
-          TAG_NAME="v25.12.6"
+          TAG_NAME="v25.12.7"
         fi
         echo "tag_name=$TAG_NAME" >> $GITHUB_OUTPUT
 
